@@ -231,7 +231,7 @@ class _TasbihCounterPageState extends State<TasbihCounterPage> {
 
       bottomNavigationBar: BottomNavigationBar(
           type: BottomNavigationBarType.fixed,
-          backgroundColor: Color(0xFF9F81BE),   // 🟣 Purple background
+          backgroundColor: Color(0xFF9F81BE),
           currentIndex: currentIndex,
           onTap: (index) {
             setState(() {
